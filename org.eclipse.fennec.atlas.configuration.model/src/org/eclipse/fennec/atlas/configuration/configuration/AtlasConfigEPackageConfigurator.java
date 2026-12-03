@@ -46,7 +46,7 @@ public class AtlasConfigEPackageConfigurator implements EPackageConfigurator {
 	 * service property.
 	 * @generated
 	 */
-	public static final String FINGERPRINT = "fp1:88529ef4d603f08ee1ad694190f433324d6f98b2155d1c5fed354ea9583dc840";
+	public static final String FINGERPRINT = "fp1:b2c885235dbe135ddd47c327263ae6b01fa5d6ac73356488e46c4904d01144c5";
 
 	private AtlasConfigPackage ePackage;
 
