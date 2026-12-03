@@ -75,6 +75,7 @@ public class AtlasConfigFactoryImpl extends EFactoryImpl implements AtlasConfigF
 			case AtlasConfigPackage.JDBC_DATA_SOURCE: return createJdbcDataSource();
 			case AtlasConfigPackage.MONGO_DATA_SOURCE: return createMongoDataSource();
 			case AtlasConfigPackage.MQTT_DATA_SOURCE: return createMqttDataSource();
+			case AtlasConfigPackage.DCAT_PUBLICATION: return createDcatPublication();
 			default:
 				throw new IllegalArgumentException("The class '" + eClass.getName() + "' is not a valid classifier");
 		}
@@ -222,6 +223,17 @@ public class AtlasConfigFactoryImpl extends EFactoryImpl implements AtlasConfigF
 	public MqttDataSource createMqttDataSource() {
 		MqttDataSourceImpl mqttDataSource = new MqttDataSourceImpl();
 		return mqttDataSource;
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public DcatPublication createDcatPublication() {
+		DcatPublicationImpl dcatPublication = new DcatPublicationImpl();
+		return dcatPublication;
 	}
 
 	/**
