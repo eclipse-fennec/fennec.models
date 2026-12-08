@@ -40,7 +40,7 @@ import org.osgi.annotation.versioning.ProviderType;
  * @generated
  */
 @ProviderType
-@EPackage(uri = ReportPackage.eNS_URI, fingerprint = "fp1:18070ab8e1c84bee8ff30df4c50a341af975f5017056699e3479c594b575cc1a", genModel = "/model/report.genmodel", genModelSourceLocations = {"model/report.genmodel","org.eclipse.fennec.compliance.report.model/model/report.genmodel"}, ecore = "/model/report.ecore", ecoreSourceLocations = "/model/report.ecore")
+@EPackage(uri = ReportPackage.eNS_URI, fingerprint = "fp1:f8bc481678957a6cb9fc2fc4eef0097121c4328eb32a7b730bbc6a894475fd16", genModel = "/model/report.genmodel", genModelSourceLocations = {"model/report.genmodel","org.eclipse.fennec.compliance.report.model/model/report.genmodel"}, ecore = "/model/report.ecore", ecoreSourceLocations = "/model/report.ecore")
 public interface ReportPackage extends org.eclipse.emf.ecore.EPackage {
 	/**
 	 * The package name.

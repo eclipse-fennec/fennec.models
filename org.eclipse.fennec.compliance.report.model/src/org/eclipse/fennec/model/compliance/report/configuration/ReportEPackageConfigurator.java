@@ -38,7 +38,7 @@ public class ReportEPackageConfigurator implements EPackageConfigurator {
 	 * service property.
 	 * @generated
 	 */
-	public static final String FINGERPRINT = "fp1:18070ab8e1c84bee8ff30df4c50a341af975f5017056699e3479c594b575cc1a";
+	public static final String FINGERPRINT = "fp1:f8bc481678957a6cb9fc2fc4eef0097121c4328eb32a7b730bbc6a894475fd16";
 
 	private ReportPackage ePackage;
 

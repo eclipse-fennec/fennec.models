@@ -60,7 +60,7 @@ public interface ComplianceReport extends EObject {
 	 * @return the value of the '<em>Report Id</em>' attribute.
 	 * @see #setReportId(String)
 	 * @see org.eclipse.fennec.model.compliance.report.ReportPackage#getComplianceReport_ReportId()
-	 * @model
+	 * @model id="true"
 	 * @generated
 	 */
 	String getReportId();
