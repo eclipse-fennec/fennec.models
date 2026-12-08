@@ -1717,7 +1717,7 @@ public class ReportPackageImpl extends EPackageImpl implements ReportPackage {
 
 		// Initialize classes, features, and operations; add parameters
 		initEClass(complianceReportEClass, ComplianceReport.class, "ComplianceReport", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
-		initEAttribute(getComplianceReport_ReportId(), ecorePackage.getEString(), "reportId", null, 0, 1, ComplianceReport.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getComplianceReport_ReportId(), ecorePackage.getEString(), "reportId", null, 0, 1, ComplianceReport.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getComplianceReport_Name(), ecorePackage.getEString(), "name", null, 0, 1, ComplianceReport.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getComplianceReport_GeneratedAt(), ecorePackage.getEString(), "generatedAt", null, 0, 1, ComplianceReport.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEAttribute(getComplianceReport_GeneratedBy(), ecorePackage.getEString(), "generatedBy", null, 0, 1, ComplianceReport.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
