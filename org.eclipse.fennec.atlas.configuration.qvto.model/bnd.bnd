@@ -20,7 +20,7 @@ Bundle-Description: QVT-O extension of the shared atlas configuration model (dat
 # Bundle Annotations
 -includeresource.model: model=model
 
-Bundle-Version: 1.0.0.SNAPSHOT
+Bundle-Version: ${base-version}.SNAPSHOT
 
 -buildpath: \
 	org.osgi.service.condition;version=latest,\

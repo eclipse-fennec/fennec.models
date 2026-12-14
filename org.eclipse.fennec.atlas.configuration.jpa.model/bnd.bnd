@@ -20,7 +20,7 @@ Bundle-Description: JPA extension of the shared atlas configuration model (JPA d
 # Bundle Annotations
 -includeresource.model: model=model
 
-Bundle-Version: 1.0.0.SNAPSHOT
+Bundle-Version: ${base-version}.SNAPSHOT
 
 -buildpath: \
 	org.osgi.service.condition;version=latest,\

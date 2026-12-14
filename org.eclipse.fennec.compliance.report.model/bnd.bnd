@@ -20,7 +20,7 @@ Bundle-Description: Compliance reports: findings, evidence and risk treatment of
 # Bundle Annotations		
 -includeresource.model: model=model
 
-Bundle-Version: 1.0.0.SNAPSHOT
+Bundle-Version: ${base-version}.SNAPSHOT
 
 -buildpath: \
 	org.osgi.service.condition;version=latest,\
