@@ -33,6 +33,7 @@ Eclipse Fennec Models — the Fennec-own EMF models as OSGi bundles: `org.eclips
 
 - **The `-generate` block is enabled in every module** (unlike common.models, where it is commented out). Every build regenerates the Java code from `.genmodel`/`.ecore`.
 - Generated code in `src/` and `src-gen*/` is committed — do not hand-edit it. After changing an `.ecore`/`.genmodel`, build and commit the regenerated code with it.
+- The compliance ecores reference each other by relative path (`../../<bsn>/model/<name>.ecore#//…`), not by nsURI: the Eclipse Ecore editor resolves the path from the workspace or, by bundle name, from a target platform; an nsURI it tries to fetch.
 - GenModel settings that matter (e.g. `get`/`body` annotations) may be duplicated in `.genmodel` and `.ecore`; change both.
 
 ## Adding a Model
