@@ -23,7 +23,7 @@ Bundle-Description: Deprecated, replaced by org.eclipse.fennec.compliance.report
 # Bundle Annotations		
 -includeresource.model: model=model
 
-Bundle-Version: 1.0.0.SNAPSHOT
+Bundle-Version: ${base-version}.SNAPSHOT
 
 -buildpath: \
 	org.osgi.service.condition;version=latest

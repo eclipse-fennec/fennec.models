@@ -24,7 +24,7 @@ src=${^src},src-gen
 # Bundle Annotations
 -includeresource.model: model=model
 
-Bundle-Version: 0.1.1.SNAPSHOT
+Bundle-Version: ${base-version}.SNAPSHOT
 
 -buildpath: \
 	org.osgi.service.condition;version=latest,\
